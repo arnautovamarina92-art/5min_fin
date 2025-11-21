@@ -1,0 +1,1 @@
+worker: python giggle_bot_final.py
